@@ -1,0 +1,8 @@
+{% extends "blog/base.html" %}
+ {% block content %}
+    {% if title %}
+        <title>Django - {{ title }}</title>
+        {% else %}
+            <title>Django - Home</title>
+    {% endif %}
+ {% endblock content %}
